@@ -1,0 +1,56 @@
+# Circuitos eléctricos
+
+## Conceptos básicos
+
+A continuación se definen los conceptos básicos y necesarios para la correcta comprensión del contenido de la asignatura.
+
+Electricidad
+: Se le considera así al flujo de electrones a través de un material.
+
+Carga eléctrica
+: Es una propiedad eléctrica de las partículas atómicas que conforman la materia. Se mide en coulombios (*C*).
+
+Corriente eléctrica ($I$)
+: Es la tasa de cambio de carga con respecto al tiempo. Medida en amperes (*A*). Existen dos tipos, la que no cambia con respecto al tiempo (corriente directa o *DC*) y la que varía sinusoidalmente con el tiempo (corriente alterna o *AC*).
+
+Voltaje o diferencia de potencial ($V$)
+: Es la energía requerida para mover una unidad de carga a través de un elemento, medida en voltios (*V*).
+
+Potencia
+: Es la tasa de generación o absorción de energía con respecto al tiempo, medida en watts (*W*). Se expresa matemáticamente como:
+
+$$
+p=vi
+$$
+
+Resistencia ($R$)
+: Es una propiedad de los materiales que les permite oponerse al flujo de la carga eléctrica. Puede variar debido a condiciones ambientales y se mide en ohms ($\Omega$).
+
+Corto circuito 
+: Es un elemento con una resistencia cercana a cero.
+
+Circuito abierto 
+: Es un elemento con una resistencia que tiende al infinito.
+
+## Ley de Ohm
+
+Establece que el voltaje (*v*) a través de una resistencia es directamente proporcional a la corriente (i) fluyendo a través de la misma resistencia. Matemáticamente se define:
+
+$$
+v=iR
+$$
+
+De aquí se deduce que $1\Omega = 1 V/A$.
+
+Explicar los conceptos de electricidad.
+(voltaje, corriente, resistencia, potencia),
+leyes de Kirchhoff y teorema de Ohm.
+Identificar componentes electrónicos.
+(resistencias, condensadores, diodos,
+transistores) según características, tipos,
+valores, aplicaciones y simbología.
+Distinguir diagramas esquemáticos de
+circuitos eléctricos. utilizando métodos
+de corrientes de malla y voltajes de
+nodo, aplicando leyes de Kirchhoff y
+teorema de Ohm.

@@ -2,24 +2,28 @@ project:
   type: book
 
 book:
-  title: "electronica-digital"
-  author: "Norah Jones"
-  date: "30/12/2026"
+  title: "Electrónica Digital"
+  author: "Luis Mendoza"
   chapters:
-    - index.qmd
-    - intro.qmd
-    - summary.qmd
-    - references.qmd
+  - index.qmd
+  - part: "Fundamentos de sistemas digitales"
+    chapters:
+        - 01-fundamentos/01-circuitos-electricos.qmd
+  - references.qmd
 
 bibliography: references.bib
+
+lang: es
 
 format:
   html:
     theme:
       - cosmo
       - brand
-  pdf:
-    documentclass: scrreprt
+    toc: true
+    number-sections: true
+    code-overflow: wrap
+
 
 
 
